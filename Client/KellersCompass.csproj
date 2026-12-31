@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>KellersCompass</AssemblyName>
+    <RootNamespace>KellersCompass</RootNamespace>
+    <Version>1.0.0</Version>
+    <Authors>Keller24</Authors>
+    <Nullable>disable</Nullable>
+    <DebugType>none</DebugType>
+    <SptDir Condition="'$(SptDir)' == ''">E:\SPT</SptDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="$(SptDir)\BepInEx\core\BepInEx.Core.dll" Private="false" />
+    <Reference Include="$(SptDir)\BepInEx\core\BepInEx.Unity.Common.dll" Private="false" />
+    <Reference Include="$(SptDir)\BepInEx\core\BepInEx.Unity.IL2CPP.dll" Private="false" />
+    <Reference Include="$(SptDir)\BepInEx\core\Il2CppInterop.Runtime.dll" Private="false" />
+    <Reference Include="$(SptDir)\BepInEx\core\Il2CppInterop.Common.dll" Private="false" />
+    <Reference Include="$(SptDir)\BepInEx\interop\*.dll" Private="false" />
+    <Reference Include="$(SptDir)\BepInEx\plugins\sptushonka\ConfigurationManager\BepInEx.KeyboardShortcut.dll" Private="false" />
+  </ItemGroup>
+</Project>
